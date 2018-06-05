@@ -19,7 +19,9 @@ And That's It!
     * Bool canTake(Actor akTarget, Int aiPerkLevel, Bool abOverride, Int aiTargetdata = 0): This is called whenever a script needs to know if the actor can take a particular level of a perk. Gather the information you need, and see if it fulfills the conditions you laid out, and return true or false. akTarget is the targeted actor, aiPerklevel is the level of the perk that is being checked. abOverride is used to override the requirements of the perk. This is usually done for debugging or speed purposes. You can ignore it, but it's better not to. In general, put this at the start of the function to fulfill it:
 
   If abOverride && aiPerkLevel >= 1 && aiPerkLevel <= AbilityArray.Length - 1
+
     Return True
+
   EndIf
 
 aiTargetdata is an optional time-saving parameter for if the script is already doing things with the actor, saving you the time of getting the actordata. Be prepared if this isn't present! Use getData() on the SCLibrary script to automatically check if it's there, or just do it yourself in the function.
