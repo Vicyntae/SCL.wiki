@@ -29,3 +29,5 @@ aiTargetdata is an optional time-saving parameter for if the script is already d
    * Bool isKnown(Actor akTarget): Checks if the perk will actually show up in perk menus. If conditions need to be filled before the player can see it, put them here. The actor is usually the currently selected actor, you probably want to focus on the player.
 
 That's it! All the information you put in will be displayed automatically with the other perks added!
+
+KEEP IN MIND: These perks do not actually do anything in of themselves. _You_ have to implement them.
